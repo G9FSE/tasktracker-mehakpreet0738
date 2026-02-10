@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "description": "Buy groceries",
+    "status": "in-progress",
+    "createdAt": "2026-02-10T14:43:47.741Z",
+    "updatedAt": "2026-02-10T14:44:22.420Z"
+  },
+  {
+    "id": 2,
+    "description": "Complete project report",
+    "status": "done",
+    "createdAt": "2026-02-10T14:44:07.333Z",
+    "updatedAt": "2026-02-10T14:44:22.488Z"
+  },
+  {
+    "id": 3,
+    "description": "Review and refactor code",
+    "status": "todo",
+    "createdAt": "2026-02-10T14:44:07.401Z",
+    "updatedAt": "2026-02-10T14:45:13.267Z"
+  }
+]

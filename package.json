@@ -1,0 +1,12 @@
+{
+  "name": "project1",
+  "version": "1.0.0",
+  "description": "A lightweight, command-line task management application built with Node.js. Organize, track, and manage your tasks efficiently directly from the terminal.",
+  "main": "task-cli.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
